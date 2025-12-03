@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Proxy</title>
+    <link rel="stylesheet" href="style.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="icon">🌐</span>
+                Web Proxy
+            </h1>
+            <p class="subtitle">Access any website safely</p>
+        </header>
+
+        <main class="main-content">
+            <div class="proxy-section">
+                <div class="url-input-container">
+                    <input 
+                        type="url" 
+                        id="urlInput" 
+                        class="url-input" 
+                        placeholder="Enter URL here (e.g., https://example.com)"
+                        autocomplete="off"
+                    >
+                    <button id="goButton" class="go-button">
+                        <span class="go-text">GO</span>
+                        <span class="go-icon">→</span>
+                    </button>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="cloakButton" class="cloak-button">
+                        <span class="cloak-icon">📄</span>
+                        Cloak as Google Docs
+                    </button>
+                    <button id="fullscreenButton" class="fullscreen-button">
+                        <span class="fullscreen-icon">⛶</span>
+                        Fullscreen
+                    </button>
+                </div>
+
+                <div class="quick-sites">
+                    <p class="quick-label">Quick Access:</p>
+                    <div class="quick-buttons">
+                        <button class="quick-btn" data-url="https://google.com">Google</button>
+                        <button class="quick-btn" data-url="https://youtube.com">YouTube</button>
+                        <button class="quick-btn" data-url="https://github.com">GitHub</button>
+                        <button class="quick-btn" data-url="https://reddit.com">Reddit</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3>🔒 How it Works</h3>
+                    <p>This proxy opens websites in about:blank tabs, keeping your browsing private and bypassing restrictions.</p>
+                </div>
+                <div class="info-card">
+                    <h3>⚡ Features</h3>
+                    <ul>
+                        <li>Full-screen browsing</li>
+                        <li>Google Docs cloaking</li>
+                        <li>No external connections</li>
+                        <li>Works offline</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Safe, secure, and private web access</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
